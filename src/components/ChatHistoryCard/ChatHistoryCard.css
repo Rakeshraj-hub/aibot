@@ -1,0 +1,13 @@
+/* ChatHistoryCard.css */
+.chat-history-card {
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chat-history-card:hover {
+  background-color: #f3e5f5;
+}
