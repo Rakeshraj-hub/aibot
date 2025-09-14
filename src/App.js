@@ -44,7 +44,7 @@ function App() {
             }}
           >
             <Sidebar
-              context={{ chat, setChat, handleCloseMenu: () => setMenuOpen(false) }}
+              chat = {chat} setChat={setChat} closeMenu={ () => setMenuOpen(false) }
             />
           </Grid>
 
